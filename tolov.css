@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration:none ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background-color: #f0f0f0;
+}
+header{
+    background-color: white;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 99;
+}
+.logo{
+    border-radius: 99px;
+    border: 3px solid rgb(76, 76, 76);
+}
+.karopka{
+    max-width: 100%;
+    width: 90%;
+    margin: 0 auto;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+.a{
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+height: 45px;
+border: 1px solid rgba(68, 68, 68, 0.323);
+padding: 0px 13px;
+border-radius: 10px;
+color: rgb(255, 128, 0);
+display: flex;
+gap: 5px;
+align-items: center;
+justify-content: center;
+}
+.a:hover{
+    background-color: rgba(0, 34, 255, 0.103);
+}
+.hed1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.Obuna{
+background: linear-gradient(90deg, rgb(236, 0, 236), rgb(97, 97, 255), rgb(0, 136, 255), aqua);
+height: 45px;
+padding: 0px 13px;
+border-radius: 10px;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 600;
+}
+.menu{
+position: fixed;
+top: 100px;
+left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 99;
+}
+.org{
+    background-color: rgb(255, 132, 0);
+     color: white;
+    border-radius:10px ;
+    width: 190px;
+    padding: 0px 10px;
+    height: 50px;
+    display: flex;
+    align-items: center;    
+    justify-content: start;
+    font-size: 20px;
+    gap: 7px;
+}
+.menua{
+    color: rgb(41, 41, 41);
+    border-radius:10px ;
+    width: 190px;
+    padding: 0px 10px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;    
+    justify-content: start;
+    font-size: 20px;
+    gap: 7px;
+    transition: 0.1s;
+}
+.menua:hover{
+    background-color: antiquewhite;
+
+}
+.orta{
+    position: absolute;
+    margin: 100px;
+    top: px;
+    left: 300px;
+    display: flex;
+    align-items: start;
+    justify-content: start; 
+    gap: 20px;
+    flex-direction: column;
+}
+.be{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.de{
+    color: grey;
+font-size: 13px;
+}
+.kkk{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    height: 400px;
+    width: 380px;
+    border-radius: 15px;
+}
+.card{
+    margin: 0 auto;
+    max-width: 100%;
+    width: 88%;
+    max-height: 100%;
+    height: 91%;
+    line-height: 40px;
+}
+hr{
+    margin: 10px 0px;
+}
+.tepa{
+    display: flex;
+align-items: center;
+justify-content: center;
+gap: 20px;
+
+}
+.b1{
+    background-color: white;
+    border: 1px solid rgba(143, 143, 143, 0.39);
+    padding: 10px 17px ;
+    border-radius: 7px;
+}
+.b1:hover{
+background-color: #f4f4f4;
+border: 1px solid rgba(128, 128, 128, 0.623);
+transition: 0.3s;
+}
+.ota{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.oll{
+    border: 1px solid rgba(128, 128, 128, 0.623);
+    background-color: #f4f4f49d;
+height: 30px;
+padding: 0px 30px;
+border-radius:10px ;
+}
+.oll:hover{
+    color: rgb(204, 0, 255);
+    border: 2px solid rgb(204, 0, 255);
+}
+.qaz{
+    background-color: rgb(255, 102, 0);
+    border: none;
+    color: white;
+    width: 330px;
+    height: 60px;
+    border-radius: 15px;
+    font-size: 20px;
+    position: relative;
+    top: 50px;
+}
+input{
+    height: 60px;
+    width: 330px;
+    background-color: white;
+    border: 1px solid rgba(143, 143, 143, 0.39);
+    border-radius: 15px;
+    color: black;
+    font-size: 22px;
+}
+.de1{
+    color: grey;
+font-size: 13px;
+position: relative;
+top: 50px;
+text-align: center;
+}
+.qaz:hover{
+    position: relative;
+    top: 40px;
+    transition: 0.4s;
+
+    box-shadow: 0px 5px 35px 1px orangered;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

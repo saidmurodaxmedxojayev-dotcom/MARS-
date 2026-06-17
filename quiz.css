@@ -1,0 +1,279 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration:none ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background-color: #f0f0f0;
+}
+header{
+    background-color: white;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 99;
+}
+.logo{
+    border-radius: 99px;
+    border: 3px solid rgb(76, 76, 76);
+}
+.karopka{
+    max-width: 100%;
+    width: 90%;
+    margin: 0 auto;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+.a{
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+height: 45px;
+border: 1px solid rgba(68, 68, 68, 0.323);
+padding: 0px 13px;
+border-radius: 10px;
+color: rgb(255, 128, 0);
+display: flex;
+gap: 5px;
+align-items: center;
+justify-content: center;
+}
+.a:hover{
+    background-color: rgba(0, 34, 255, 0.103);
+}
+.hed1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.Obuna{
+background: linear-gradient(90deg, rgb(236, 0, 236), rgb(97, 97, 255), rgb(0, 136, 255), aqua);
+height: 45px;
+padding: 0px 13px;
+border-radius: 10px;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 600;
+}
+.menu{
+position: fixed;
+top: 100px;
+left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 99;
+}
+.org{
+    background-color: rgb(255, 132, 0);
+     color: white;
+    border-radius:10px ;
+    width: 190px;
+    padding: 0px 10px;
+    height: 50px;
+    display: flex;
+    align-items: center;    
+    justify-content: start;
+    font-size: 20px;
+    gap: 7px;
+}
+.menua{
+    color: rgb(41, 41, 41);
+    border-radius:10px ;
+    width: 190px;
+    padding: 0px 10px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;    
+    justify-content: start;
+    font-size: 20px;
+    gap: 7px;
+    transition: 0.1s;
+}
+.menua:hover{
+    background-color: antiquewhite;
+
+}
+.uy{
+    position: absolute;
+    margin-top: 100px;
+    left: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 15px;
+    width: 890px;
+    height: 400px;
+}
+.bu{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 15px;
+    
+}
+.bbb{
+    margin-top: 30px;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(0, 123, 255);
+    border: none;
+    border-radius: 10px;
+}
+.bx-revision{
+    transform: scale(2,2);
+}
+.line{
+background-color: rgba(128, 128, 128, 0.397);
+height: 10px;
+border-radius: 99px;
+margin-top:25px ;
+width: 820px;
+display: block;
+position: absolute;
+bottom: 265px;
+left: -340px;
+}
+.rux{
+    width: 92%;
+    height: 75%;
+    
+}
+.hh{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.w25{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.jovob input{
+    width: 35px;
+    height: 30px;
+    border-radius: 10px;
+    margin: 0px 4px;
+    border: 1px solid grey;
+
+}
+.jovob{
+background-color: rgba(0, 0, 255, 0.03);
+border-radius: 10px;
+border: 2px solid rgba(0, 0, 255, 0.196);
+height: 50px;
+display: flex;
+align-items: center;
+padding: 10px;
+}
+.ce{
+    display: flex;
+    justify-content: center;
+    align-content:center ;
+    
+  
+}
+.ok{
+    background-color: rgba(0, 106, 255, 0.704);
+    border: 1px solid;
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 10px;
+    height: 60px;
+    width: 120px;
+     position: relative;
+   left: 340px;
+   top: 240px;
+   
+}
+.chiq{
+    background-color: rgba(255, 128, 0, 0.788);
+    border: 1px solid;
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 10px;
+    height: 60px;
+    width: 120px;
+     position: absolute;
+   display: none;
+   margin-left: 150px;
+   top: 0px;
+   
+}
+.chiq:active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+.ok:focus .line{
+ background-color: rgba(33, 180, 0, 0.919);
+}
+.ok:focus .chiq{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.ol{
+    width: 120px;
+    height: 300px;
+position: absolute;
+}
+.line:focus{
+background-color:  rgba(128, 128, 128, 0.397);
+}
+
+.box{
+    height:35px;
+    padding: 5px 3px ;
+    margin-left: 3px;
+    background-color: #d5d1d1b8;
+    border-radius:5px ;
+    border: 1px solid rgba(128, 128, 128, 0.444);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

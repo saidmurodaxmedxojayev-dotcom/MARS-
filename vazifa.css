@@ -1,0 +1,284 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration:none ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background-color: #f0f0f0;
+}
+header{
+    background-color: white;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 99;
+}
+.logo{
+    border-radius: 99px;
+    border: 3px solid rgb(76, 76, 76);
+}
+.karopka{
+    max-width: 100%;
+    width: 90%;
+    margin: 0 auto;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+.a{
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+height: 45px;
+border: 1px solid rgba(68, 68, 68, 0.323);
+padding: 0px 13px;
+border-radius: 10px;
+color: rgb(255, 128, 0);
+display: flex;
+gap: 5px;
+align-items: center;
+justify-content: center;
+}
+.a:hover{
+    background-color: rgba(0, 34, 255, 0.103);
+}
+.hed1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.Obuna{
+background: linear-gradient(90deg, rgb(236, 0, 236), rgb(97, 97, 255), rgb(0, 136, 255), aqua);
+height: 45px;
+padding: 0px 13px;
+border-radius: 10px;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 600;
+}
+.menu{
+position: fixed;
+top: 100px;
+left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 99;
+}
+.org{
+    background-color: rgb(255, 132, 0);
+     color: white;
+    border-radius:10px ;
+    width: 190px;
+    padding: 0px 10px;
+    height: 50px;
+    display: flex;
+    align-items: center;    
+    justify-content: start;
+    font-size: 20px;
+    gap: 7px;
+}
+.menua{
+    color: rgb(41, 41, 41);
+    border-radius:10px ;
+    width: 190px;
+    padding: 0px 10px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;    
+    justify-content: start;
+    font-size: 20px;
+    gap: 7px;
+    transition: 0.1s;
+}
+.menua:hover{
+    background-color: antiquewhite;
+
+}
+.uy{
+    position: absolute;
+    margin-top: 100px;
+    left: 300px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+    width: 890px;
+}
+.chq{
+    background-color: white;
+    border: 1px solid rgba(143, 143, 143, 0.39);
+    padding: 10px 17px ;
+    border-radius: 7px;
+    font-size: 14px;
+    color: black;
+}
+.zxc{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 890px;
+        font-weight: 400;
+
+}
+.pro{
+    background-color: white;
+    border-radius: 15px;
+    height: 100px;
+    padding: 20px ;
+    width: 100%;
+
+}
+.pro h3{
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+.ota{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.bola{
+    background-color: white;
+    width: 49%;
+    height: 250px;
+padding: 20px;
+border-radius: 15px;
+}
+.bola2{
+    background-color: white;
+    width: 49%;
+    height: 250px;
+padding: 20px;
+border-radius: 15px;
+}
+ol li{
+    margin-left: 10px;
+    
+}
+ol{
+    margin-top: 10px;
+}
+.gr{
+    color: grey;
+    text-align: center;
+    margin-top: 100px;
+}
+.w4{
+    font-weight: 500;
+}
+.kotta{
+    height: 430px;
+    width: 100%;
+    margin-bottom: 15px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+font-weight: 500;
+
+}
+.cl{
+    height: 100px;
+    position: relative;
+    top: 0px;
+}
+.fayl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 15px;
+    margin: 20px 0px;
+    height: 200px;
+    border: 1px dashed rgba(128, 128, 128, 0.419);
+}
+.fayl p{
+margin-top: 30px;
+}
+.fayl:hover{
+    border: 1px dashed orange;
+}
+.olo{
+    color: rgb(255, 98, 0);
+}
+.in{
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 255, 0.244);
+    display: flex;
+    justify-content: end;
+    align-items:center ;
+    background-color: rgba(229, 229, 229, 0.599);
+}
+.in i{
+    transform: scale(1.5,1.5);
+    position: relative;
+    right: 20px;
+
+}
+input{
+    width: 790px;
+    height: 33px;
+    border: none;
+    border-radius: 0px 5px 5px 0px ;
+    border-left: 1px solid rgba(0, 0, 255, 0.244);
+}
+textarea{
+    width: 100%;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 255, 0.244);
+    margin: 10px 0px;
+}
+.ka{
+    display: flex;
+    justify-content: end;
+}
+.ka button{
+    background-color: white;
+    border: 1px solid rgba(128, 128, 128, 0.262);
+    border-radius:5px ;
+    padding: 8px 15px;
+    color: rgba(128, 128, 128, 0.649);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
